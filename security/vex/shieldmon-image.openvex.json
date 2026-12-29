@@ -25,7 +25,7 @@
       ],
       "status": "not_affected",
       "justification": "vulnerable_code_not_in_execute_path",
-      "impact_statement": "HTTP/2 server connection-level flow control: syft and grype (go1.26.8) run as command-line clients and start no HTTP server. ShieldMon itself, whose 'serve' command is an HTTP server, is built with go1.27.3 and is not covered by this statement.",
+      "impact_statement": "HTTP/2 server connection-level flow control: syft and grype (go1.26.8) run as command-line clients and start no HTTP server. ShieldMon itself, whose 'serve' command is an HTTP server, is built with go1.27.5 and is not covered by this statement.",
       "status_notes": "Reviewed for v0.2.0; re-review when syft or grype ship with go >= 1.26.9.\nexpires: 2027-01-31T00:00:00Z"
     }
   ]
